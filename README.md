@@ -55,10 +55,10 @@ This project demonstrates bidirectional CAN Bus communication:
 ### CAN Bus Connection
 Connect the two MCP2515 modules together:
 ```
-MCP2515 (ESP32C3) CAN_H ──────── CAN_H MCP2515 (STM32F103C8T6)
-MCP2515 (ESP32C3) CAN_L ──────── CAN_L MCP2515 (STM32F103C8T6)
-                  120Ω           120Ω
-                Terminator      Terminator
+MCP2515 (ESP32-C3) CAN_H ──────── CAN_H MCP2515 (STM32F103C8T6)
+MCP2515 (ESP32-C3) CAN_L ──────── CAN_L MCP2515 (STM32F103C8T6)
+                   120Ω           120Ω
+				Terminator      Terminator
 ```
 
 ## 4. Required Libraries
